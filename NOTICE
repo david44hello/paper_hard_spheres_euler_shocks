@@ -1,0 +1,8 @@
+Copyright (C) Dave Goel 2026--now. All rights reserved for our own Lean sources and their documentation, see LICENSE.
+
+lean/HardSphereEuler/External/BoltzmannCollision.lean includes work by the Google DeepMind
+Formal Papers contributors,
+https://github.com/google-deepmind/formal-papers
+Apache License 2.0, reproduced in lean/licenses/Apache-2.0.txt.
+
+The file is adapted with revised module name and imports for Lean v4.37.1.

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "HardSphereEuler.lem_ext_decay",
+    "HardSphereEuler.cor_int_cone",
+    "HardSphereEuler.prop_noneq_gauss",
+    "HardSphereEuler.thm_kinetic_bridge_part1",
+    "HardSphereEuler.prop_nonneg",
+    "HardSphereEuler.thm_slab_contraction",
+    "HardSphereEuler.lem_gauss_lower",
+    "HardSphereEuler.thm_unit_gluing",
+    "HardSphereEuler.thm_kinetic_bridge",
+    "HardSphereEuler.thm_large_box",
+    "HardSphereEuler.thm_unit_torus"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
